@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Azure.Cosmos" Version="3.64.0" />
+    <PackageReference Include="Microsoft.Azure.Cosmos" Version="3.65.0" />
     <PackageReference Include="Microsoft.Extensions.AI" Version="11.1.0" />
     <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.1.0" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
