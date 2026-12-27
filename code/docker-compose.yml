@@ -2,6 +2,6 @@
 name: dotnet-semantic-search
 services:
   readme-only:
-    image: alpine:3.24
+    image: alpine:3.25
     command: ["true"]
     profiles: ["unused"]
